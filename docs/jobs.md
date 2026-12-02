@@ -7,14 +7,14 @@
 | CIF | 15496736 |
 | Brand | Zitec |
 | Status | activ |
-| Location | MUNICIPIUL BUCUREŞTI, SECTOR 3, SPL UNIRII, NR.165, CLĂDIREA TN. OFFICES 2. , ET.6 |
+| Location | Bucuresti |
 | Website | [https://www.zitec.com](https://www.zitec.com) |
 | Careers | [https://careers.makeit.software/jobs](https://careers.makeit.software/jobs) |
-| Last Scraped | 2026-11-30 |
+| Last Scraped | 2026-12-02 |
 
 ## Current Job Listings (4)
 
-_Generated: 2026-11-30T17:34:47.342Z_
+_Generated: 2026-12-02T00:34:20.744Z_
 
 ### DevSecOps Engineering Manager
 
