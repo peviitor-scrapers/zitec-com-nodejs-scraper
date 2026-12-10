@@ -10,36 +10,15 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 3, SPL UNIRII, NR.165, CLĂDIREA TN. OFFICES 2. , ET.6 |
 | Website | [https://www.zitec.com](https://www.zitec.com) |
 | Careers | [https://careers.makeit.software/jobs](https://careers.makeit.software/jobs) |
-| Last Scraped | 2026-12-09 |
+| Last Scraped | 2026-12-10 |
 
-## Current Job Listings (4)
+## Current Job Listings (1)
 
-_Generated: 2026-12-09T19:32:44.828Z_
-
-### DevSecOps Engineering Manager
-
-- **URL:** [https://careers.makeit.software/jobs/8341392-devsecops-engineering-manager](https://careers.makeit.software/jobs/8341392-devsecops-engineering-manager)
-- **Work Mode:** on-site
-- **Location:** România
-- **Status:** scraped
-
-### Business Line Director, Financial Services
-
-- **URL:** [https://careers.makeit.software/jobs/7294876-business-line-director-financial-services](https://careers.makeit.software/jobs/7294876-business-line-director-financial-services)
-- **Work Mode:** on-site
-- **Location:** România
-- **Status:** scraped
+_Generated: 2026-12-10T21:30:50.330Z_
 
 ### Sales Consultant - Mirro
 
 - **URL:** [https://careers.makeit.software/jobs/6503662-sales-consultant-mirro](https://careers.makeit.software/jobs/6503662-sales-consultant-mirro)
 - **Work Mode:** on-site
 - **Location:** București
-- **Status:** scraped
-
-### Unlock secret level!
-
-- **URL:** [https://careers.makeit.software/jobs/2575938-unlock-secret-level](https://careers.makeit.software/jobs/2575938-unlock-secret-level)
-- **Work Mode:** on-site
-- **Location:** România
 - **Status:** scraped
