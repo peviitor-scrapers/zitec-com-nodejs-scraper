@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 3, SPL UNIRII, NR.165, CLĂDIREA TN. OFFICES 2. , ET.6 |
 | Website | [https://www.zitec.com](https://www.zitec.com) |
 | Careers | [https://careers.makeit.software/jobs](https://careers.makeit.software/jobs) |
-| Last Scraped | 2026-12-13 |
+| Last Scraped | 2026-12-14 |
 
 ## Current Job Listings (1)
 
-_Generated: 2026-12-13T20:29:51.052Z_
+_Generated: 2026-12-14T23:42:08.512Z_
 
 ### Sales Consultant - Mirro
 
