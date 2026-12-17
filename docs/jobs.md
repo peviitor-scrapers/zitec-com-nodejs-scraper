@@ -7,14 +7,14 @@
 | CIF | 15496736 |
 | Brand | Zitec |
 | Status | activ |
-| Location | Bucuresti |
+| Location | MUNICIPIUL BUCUREŞTI, SECTOR 3, SPL UNIRII, NR.165, CLĂDIREA TN. OFFICES 2. , ET.6 |
 | Website | [https://www.zitec.com](https://www.zitec.com) |
 | Careers | [https://careers.makeit.software/jobs](https://careers.makeit.software/jobs) |
-| Last Scraped | 2026-12-16 |
+| Last Scraped | 2026-12-17 |
 
 ## Current Job Listings (1)
 
-_Generated: 2026-12-16T16:23:42.144Z_
+_Generated: 2026-12-17T11:59:10.400Z_
 
 ### Sales Consultant - Mirro
 
