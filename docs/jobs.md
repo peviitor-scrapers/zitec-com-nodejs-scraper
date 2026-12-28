@@ -10,11 +10,11 @@
 | Location | Bucuresti |
 | Website | [https://www.zitec.com](https://www.zitec.com) |
 | Careers | [https://careers.makeit.software/jobs](https://careers.makeit.software/jobs) |
-| Last Scraped | 2026-12-27 |
+| Last Scraped | 2026-12-28 |
 
 ## Current Job Listings (1)
 
-_Generated: 2026-12-27T12:14:24.012Z_
+_Generated: 2026-12-28T14:57:18.200Z_
 
 ### Sales Consultant - Mirro
 
